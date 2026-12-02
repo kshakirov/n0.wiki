@@ -1,5 +1,7 @@
 # Первый контакт с Node-API
 
+> Исторический учебный журнал. Это описание раннего эксперимента, не текущий контракт N0. Актуальное устройство: [Home](https://github.com/kshakirov/n0/wiki/Home-RU), [граница и компоненты](https://github.com/kshakirov/n0/wiki/Components-RU), [память](https://github.com/kshakirov/n0/wiki/Memory-Model-RU). Original Russian historical notes; current English documentation starts at [Home](https://github.com/kshakirov/n0/wiki/Home).
+
 Я начал с простого вопроса: как Node.js может вызвать код, написанный на Rust, если Node обычно показывает нативные модули на C и C++?
 
 ## Где встречаются Node и Rust

@@ -1,15 +1,19 @@
-# N0
+# Home
 
-N0 — мой эксперимент с минимальным потоком байтов между Node.js и Rust.
+[Русский](https://github.com/kshakirov/n0/wiki/Home-RU) · [Home](https://github.com/kshakirov/n0/wiki/Home)
 
-Я двигаюсь небольшими проверяемыми шагами: сначала выясняю физический механизм, затем закрепляю его кодом и только после этого добавляю следующий слой.
+N0 is an experimental Node.js TCP server with a native Rust HTTP parser. Node owns sockets and buffers; Rust processes bytes through N-API. Fixed and chunked bodies use streaming state and bulk payload copies. The URI router is a separate prototype, not an integrated routing service.
 
-## Исследовательский журнал
+## System knowledge
 
-- [Первый контакт с Node-API](Node-API-first-contact)
+- [Computer Science Passport](https://github.com/kshakirov/n0/wiki/Computer-Science-Passport)
+- [Architecture and execution](https://github.com/kshakirov/n0/wiki/Architecture)
+- [Components](https://github.com/kshakirov/n0/wiki/Components)
+- [Memory Model](https://github.com/kshakirov/n0/wiki/Memory-Model)
+- [Engineering Decisions](https://github.com/kshakirov/n0/wiki/Engineering-Decisions)
+- [Research](https://github.com/kshakirov/n0/wiki/Research)
+- [Performance](https://github.com/kshakirov/n0/wiki/Performance)
+- [Development](https://github.com/kshakirov/n0/wiki/Development)
+- [Glossary](https://github.com/kshakirov/n0/wiki/Glossary)
 
-## Текущая работа
-
-- [#1 — Провожу Node Buffer через Rust без копирования](https://github.com/kshakirov/n0/issues/1)
-
-Исходный код отвечает на вопрос «что работает», а эта Wiki сохраняет ход рассуждений: почему я выбрал такой путь и что именно доказал экспериментом.
+This Wiki describes current behavior. Decisions live in repository ADRs, measurements in benchmark records, tasks in issues, and change history in Git.
